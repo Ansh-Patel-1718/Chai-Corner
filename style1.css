@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar {
+    background-color: #3b2a20;
+    padding: 15px 20px;
+    text-align: center;
+}
+.logo{
+    color: #f5c16c;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+.nav-links a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid #f5c16c;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 20px;
+}
+.hero{
+    background-color: #9d4904d3;
+    padding: 60px 60px;
+    text-align: center;
+    color: white;
+}
+.hero-small{
+    font-style: italic;
+    
+}
+.hero-title{
+    font-size: 52px;
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px;  
+}
+.hero-text{
+    font-size: 20px;
+    font-family: Georgia, serif;
+    margin-bottom: 30px;
+}
+.btn{
+    color: white;
+    background-color: black;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid #f5c16c;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 20px;font-weight: bold;
+}
+#about{
+    text-align: center;
+}
+.section {
+    text-align: center;
+}
+
+.section-title{
+    text-align: center;
+    border-bottom: 2px solid #c17a07;
+    max-width: 300px;
+    margin: 50px auto;
+    font-size: 40px;
+    border-radius: 20px;
+} 
+.about-text{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    max-width: 800px;
+    margin: 50px auto;
+}
+#menu{
+    background-color: rgb(192, 165, 165);
+    max-width: 800px;
+    max-height: 500px;
+    margin: 0px auto;
+    overflow-y: auto ;
+    border-radius: 20px;
+}
+.card{
+    width: 200px;
+    height: 250px;
+    margin: 10px;
+    background-color: aliceblue;
+    display:inline-block;
+    border: 2px solid rgba(105, 37, 3, 0.848);
+    border-radius: 20px;
+}
+.card-icon{
+    height: 75px;
+    width: 75px;
+    background-color: #f6e6d3;
+    font-size: 40px;
+    margin: 10px auto;
+    border-radius: 50%;
+    padding-top: 8px;
+    border: 2px dotted red;
+}   
+.offer-text{
+    font-size: 20px;
+    padding: 20px 0px;
+    border: 2px dotted red;
+    background-color: #e7c183a3;
+    text-align: center;
+    margin-top: 20px;
+    word-spacing: 5px;
+}
+.reviews-box{
+    max-width: 600px;
+    max-height: 200px;
+    background-color: #f6e6d3;
+    margin: 2px auto;
+    overflow-y: scroll;
+    border-radius: 20px;
+    border: 2px solid #c17a07;
+}
+.reviews-box .review{
+    font-size: 20px;
+    border-left: 4px solid rgb(181, 68, 2, 0.931);
+    margin: 10px 5px;
+}
+.title{
+    text-align: center;
+    border-bottom: 2px solid #c17a07;
+    max-width:400px;
+    margin: 50px auto;
+    font-size: 40px;
+    border-radius: 20px;
+}
+.info-box{
+    height: 100px;
+    width: 200px;
+    border: 1px solid rgba(135, 93, 2, 0.541);
+    display: inline-block;
+    margin: 15px;
+    background-color: #f6e6d3;
+    padding-top: 5px;
+    border-radius: 20px;
+}
+.footer{
+    text-align: center;
+    background-color:#d5a97393;
+    border:1px solid #c87f0a93;
+}
+.price{
+    border: 1px solid rgba(28, 44, 8, 0.75);
+    border-radius: 20px;
+    background-color: #edc492;
+    padding: 5px;
+    font-weight: bold;
+}
+.card-text{
+    margin-bottom: 10px;
+}
+.card-title{
+    font-family: "Mogra", system-ui;
+}
